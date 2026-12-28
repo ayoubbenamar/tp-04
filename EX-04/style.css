@@ -1,6 +1,8 @@
-/* Feuille de style additionnelle : EX-04/style.css */
-/* Exemple :
-section {
-  border-radius: 12px;
-}
-*/
+.a p:first-of-type { color: red; }
+.a p:last-of-type { color: purple; }
+
+.a p:nth-of-type(2) { text-decoration: underline; }
+.a p:nth-last-of-type(2) { font-style: italic; }
+
+p:only-of-type { background-color: lightblue; }
+.a :not(p) { background-color: #ffeb99; }
