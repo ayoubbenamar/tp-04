@@ -9,3 +9,7 @@ td {
  height: 80px;
  border: 1px solid gray;
 }
+
+.t { vertical-align: top; }
+.m { vertical-align: middle; }
+.b { vertical-align: bottom; }
