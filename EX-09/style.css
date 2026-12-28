@@ -13,3 +13,7 @@ td {
 .t { vertical-align: top; }
 .m { vertical-align: middle; }
 .b { vertical-align: bottom; }
+
+.sup { vertical-align: super; }
+.sub { vertical-align: sub; }
+
