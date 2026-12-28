@@ -13,3 +13,9 @@ p {
  letter-spacing: 3px;
  word-spacing: 15px;
 }
+
+.ind {
+ text-indent: 40px;
+ line-height: 30px;
+}
+
