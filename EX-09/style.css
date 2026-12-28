@@ -1,0 +1,11 @@
+h2 { text-align: center; }
+.j {
+ text-align: justify;
+ width: 360px;
+}
+
+td {
+ width: 110px;
+ height: 80px;
+ border: 1px solid gray;
+}
