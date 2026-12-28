@@ -8,3 +8,7 @@ h1 { text-transform: uppercase; }
 
 .f { text-transform: capitalize; }
 .g { text-transform: lowercase; }
+
+.h { text-decoration: line-through; }
+.i { text-decoration: overline; }
+.j { text-decoration: underline; }
