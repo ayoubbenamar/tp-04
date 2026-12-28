@@ -1,0 +1,4 @@
+a:link { color: blue; text-decoration: none; }
+a:visited { color: purple; }
+a:hover { color: orange; }
+a:active { color: red; }
